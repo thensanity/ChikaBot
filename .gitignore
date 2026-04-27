@@ -1,0 +1,9 @@
+node_modules/
+dist/
+web/dist/
+*.log
+.env
+.env.*
+chikabot-workspace/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,9 @@
+{
+  "name": "ChikaBot",
+  "short_name": "ChikaBot",
+  "description": "Local-first assistant — permissions, life log, multi-device",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f1216",
+  "theme_color": "#171b22"
+}
